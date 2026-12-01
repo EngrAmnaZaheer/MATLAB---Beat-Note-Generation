@@ -110,7 +110,7 @@ The product is a two-tone signal containing 50 Hz and 150 Hz components. It is u
 
 ### MATLAB Low-Sampled Output
 
-The following image is the actual MATLAB figure screenshot supplied for this project. It shows the three continuous-looking plots produced by the original code over the full 0–2 second interval.
+The following image is the actual MATLAB figure screenshot supplied for this project. It shows the three continuous-looking plots produced by the low sampled code over the full 0–2 second interval.
 
 ![MATLAB low-sampled output](images/matlab_low_sampled_output.png)
 

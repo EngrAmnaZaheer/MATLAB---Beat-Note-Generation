@@ -115,3 +115,6 @@ The following image is the actual MATLAB figure screenshot supplied for this pro
 ![MATLAB low-sampled output](images/matlab_low_sampled_output.png)
 
 **Visualization note:** The original continuous-looking plots use `fs = 1000 Hz` over 2 seconds (2001 plotted samples). For a less crowded view of individual discrete-time samples, the discrete-time example uses `n = 0:30` (31 samples) and `stem()`. This shorter discrete sequence is intended to make individual sample values easier to inspect; it does not change the parameters of the original continuous-looking example.
+
+### Author 
+Engr.Amna Zaheer
